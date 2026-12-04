@@ -443,6 +443,30 @@ The Threat Hunting section was used to search, filter and investigate endpoint s
 The Windows 10 was visible within the Wazuh monitoring interface and security event data was available for investigation.
 
 **Screenshot Evidence:**
+![Wazuh Security Monitoring Dashboard](Screenshots/wazuh-security-monitoring-dashboard.png)
+
+**Security Relevance:**
+Centralized monitoring allows a SOC analyst to investigate endpoint activities from a single platform instead of manually reviewing logs on individual systems.
+
+---
+
+#### 4.2 Monitoring Windows Failed Logon Events
+Failed logon events were generated on the Windows 10 endpoint to simulate unsuccessful authentication activity.
+These events were investigated through the Wazuh Dashboard to identify authentication failures.
+
+**Windows Security Event:**
+- Event ID: `4625`
+- Event Description: An account failed to log on.
+
+**Search Query Executed:**
+```text
+data.win.system.eventID:4625
+```
+
+**Activities Performed:**
+1. Generated a failed logon attempt on the Windows 10 endpoint.
+2. Opened the Wazuh Dashboard and navigated to the Threat Hunting.
+3. Applied the Event ID
 
 
 ### Phase 5: Custom Detection Rules 
