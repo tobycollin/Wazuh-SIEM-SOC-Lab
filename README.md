@@ -466,7 +466,18 @@ data.win.system.eventID:4625
 **Activities Performed:**
 1. Generated a failed logon attempt on the Windows 10 endpoint.
 2. Opened the Wazuh Dashboard and navigated to the Threat Hunting.
-3. Applied the Event ID
+3. Applied the Event ID 4625 search query.
+4. Located the failed authentication event.
+5. Examined the event details to identify the affected account and event timestamp.
+6. Reviewed the available authentication information for investigation.
+
+**Verification Results:**
+The failed logon event was successfully collected and displayed in the Wazuh Dashboard.
+The event confirmation that Windows authentication failures were being monitored by the SIEM platform.
+
+**Screenshot Evidence:**
+![Windows Incorrect Password Screenshot](Screenshots/windows-incorrect-password-screenshot.png)
+![Windows Failed Logon Events](Screeshots/windows-failed-logon-events.png)
 
 
 ### Phase 5: Custom Detection Rules 
