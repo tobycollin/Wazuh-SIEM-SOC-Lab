@@ -476,8 +476,8 @@ The failed logon event was successfully collected and displayed in the Wazuh Das
 The event confirmation that Windows authentication failures were being monitored by the SIEM platform.
 
 **Screenshot Evidence:**
-![Windows Incorrect Password Screenshot](Screenshots/windows-incorrect-password-screenshot.png)
-![Windows Failed Logon Events](Screeshots/windows-failed-logon-events.png)
+![Windows Incorrect Password Screenshot](Screenshots/windows10-incorrect-password-screenshot.png)
+![Windows Failed Logon Events](Screeshots/windows-failed-logon-event.png)
 
 
 ### Phase 5: Custom Detection Rules 
