@@ -480,6 +480,38 @@ The event confirmation that Windows authentication failures were being monitored
 
 ![Windows Failed Logon Events](Screenshots/windows-failed-logon-event.png)
 
+**Security Relevance:**
+Failed logon events can provide indicators of suspicious authentication activity, including repeated password failures, attempted unauthorized access and possible brute-force behavior. 
+Monitoring these events helps to identify authentication patterns that may require further investigation.
+
+---
+
+#### 4.3 Monitoring Windows Successful Logon Events
+Successful logon events were monitored to observe normal authentication activity on the Windows 10 endpoint.
+
+**Windows Security Event:**
+- Event ID: `4624`
+- Event Description: An account was successfully logged on.
+
+**Search Query Executed:**
+```text
+data.win.system.eventID:4624
+```
+
+**Activities Performed:**
+1. Accessed the Wazuh Threat Hunting interface.
+2. Applied the Event ID 4624 search query.
+3. Filtered the collected Windows authentication events.
+4. Examined the available event details.
+5. Reviewed the username, logon type, computer name and source IP address
+
+**Verification Results:**
+Successful Windows logon events were identified through the Wazuh Dashboard.
+The collected events provided visibility into authentication activity on the Windows 10 endpoint.
+
+**Screenshot Evidence:**
+
+
 
 ### Phase 5: Custom Detection Rules 
 Creating and testing Wazuh detection rules for suspicious security activities.
