@@ -510,6 +510,7 @@ Successful Windows logon events were identified through the Wazuh Dashboard.
 The collected events provided visibility into authentication activity on the Windows 10 endpoint.
 
 **Screenshot Evidence:**
+![Windows Successful Logon Events](Screenshots/windows-successful-logon-events.png)
 
 
 
