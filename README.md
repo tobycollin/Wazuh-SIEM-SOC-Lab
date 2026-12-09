@@ -656,7 +656,7 @@ The validation process checks the Wazuh analysis configuration, including the cu
 4. Confirmed the configuration was ready for testing.
 
 **Screenshot Evidence:**
-
+![Local Xml Rule](Screenshots/local-xml-rules.png)
 
 
 ### Phase 6: Security Investigation 
