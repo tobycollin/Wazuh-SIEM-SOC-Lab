@@ -703,6 +703,17 @@ After generating the event, the Guest account was disabled again to restore the 
 Disable-LocalUser -Name "Guest"
 ```
 
+**Screenshot Evidence:**
+![Windows Account Security Event](Screenshots/windows-account-security-event.png)
+
+**Security Relevance:**
+Enabling a built-in account unexpectedly may introduce an unauthorized access opportunity.
+Monitoring account enablement events helps identify potentially suspicious account modification and supports endpoint security investigations.
+
+---
+
+#### 5.5 Ve
+
 
 
 ### Phase 6: Security Investigation 
