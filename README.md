@@ -658,6 +658,52 @@ The validation process checks the Wazuh analysis configuration, including the cu
 **Screenshot Evidence:**
 ![Local Xml Rule](Screenshots/local-xml-rules.png)
 
+**Verification:**
+The configured validation command was used to check the custom rule before restarting the Wazuh Manager.
+
+---
+
+#### 5.3 Restarting and Verifying the Wazuh Manager
+The Wazuh Manager was restarted to load the newly created custom detection rule.
+**Command Executed:**
+```bash
+sudo systemctl restart wazuh-manager
+```
+The service status was checked to verify that the Wazuh Manager was running.
+
+**Verification Command:**
+```bash
+sudo systemctl status wazuh-manager
+```
+**Expected Service Status:**
+```text
+Active: active (running)
+```
+**Verification Results:**
+The Wazuh Manager service status was used to confirm that the SIEM platform was operational after the custom rule configuration.
+
+---
+
+#### 5.4 Generating a Windows Account Security Event
+A Windows account management event was generated on the Windows 10 endpoint to test the custom detection rule.
+**Windows Security Event:**
+- Event ID: `4722`
+- Event Description: A user account was enabled.
+- Target Account: `Guest`
+
+**PowerShell Command:**
+```powershell
+Enable-LocalUser -Name "Guest"
+```
+This command enables the local Guest account and generates the corresponding Windows account management event when auditing is configured.
+After generating the event, the Guest account was disabled again to restore the endpoint's previous security state.
+
+**Restoration Command:**
+```powershell
+Disable-LocalUser -Name "Guest"
+```
+
+
 
 ### Phase 6: Security Investigation 
 Analyzing security alerts and documenting investigation findings
