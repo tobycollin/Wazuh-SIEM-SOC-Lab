@@ -712,7 +712,57 @@ Monitoring account enablement events helps identify potentially suspicious accou
 
 ---
 
-#### 5.5 Ve
+#### 5.5 Verifying the Custom Detection Alert in Wazuh
+After generating the Windows account enable event, the Wazuh Dashboard was used to investigate the collected security event.
+
+**Search Query:**
+```text
+data.win.eventdata.targetUserName:Guest AND data.win.system.eventID:4722
+```
+
+**Activities Performed:**
+1. Accessed the Wazuh Dashboard.
+2. Navigated to the Threat Hunting section.
+3. Applied the search query for Event ID `4722` and the Guest account.
+4. Located the collected Windows account management event.
+5. Examined the event details and associated alert.
+6. Verified the custom rule ID and alert description where the rule matched.
+
+**Custom Rule Details:**
+- Rule ID: `100200`
+- Rule Description: Security Alert: Windows Guest account has been enabled.
+- Event ID: `4722`
+
+**Verification Results:**
+The generated Windows account management event was investigated through the Wazuh Dashboard to verify the custom detection logic.
+
+---
+
+#### 5.6 Verification Summary
+The following activities were performed as part of the custom detection rule implementation:
+| Activity | Verification |
+|---|---|
+| Custom Wazuh rule creation | Rule defined in `local_rules.xml` |
+| Configuration validation | Wazuh analysis validation command executed |
+| Wazuh Manager restart | Service status checked |
+| Windows account event generation | Event ID `4722` generated |
+| Custom alert investigation | Event searched in Wazuh Dashboard |
+| Endpoint security restoration | Guest account disabled after testing |
+
+---
+
+#### Security Relevance 
+Custom detection rule allow SOC analysts to define detection logic based on specific security requirements and observed threats.
+This phase demonstrates how Wazuh can be extended beyond default monitoring capabilities to identify targeted security activities.
+Custom detection rules support:
+- Identification of suspicious account modification
+- Monitoring of privileged or sensitive account activity
+- Detection of potentially unauthorized access opportunities
+- Improved security event visibility
+- Development of threat-specific detection logic
+- Practical alert validation and investigation
+
+---
 
 
 
